@@ -75,25 +75,13 @@ export const initialWeddingData = {
 
   // Celebrations & Events Timeline
   events: [
-     {
-      id: 'evt-mehendi',
-      eventNumber: 'Event 1',
-      name: 'Mehendi Ceremony',
-      date: 'January 23, 2027',
-      time: '10:00 AM',
-      timingsDisplay: '10:00 AM onwards',
-      dressCode: 'Shades of Green & Floral Ethnic Attire',
-      venue: 'Chala Rohit street, vapi 396191',
-      description: 'A joyful celebration filled with music, laughter, colourful traditions, and beautiful mehendi designs, creating memories to cherish forever.',
-      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
-    },
     {
       id: 'evt-ganesh-pooja',
       eventNumber: 'Event 1',
       name: 'Ganesh Pooja',
       date: 'January 24, 2027',
-      time: '08:45 AM',
-      timingsDisplay: '08:45 AM onwards',
+      time: '08:30 AM',
+      timingsDisplay: '08:30 AM onwards',
       dressCode: 'Festive Yellow & Mustard Attire',
       venue: 'Chala Rohit street, vapi 396191',
       description: 'Inviting our beloved Bappa to grace the occasion and bless us with happiness, prosperity, and togetherness.',
@@ -104,8 +92,8 @@ export const initialWeddingData = {
       eventNumber: 'Event 2',
       name: 'Haldi Ceremony',
       date: 'January 24, 2027',
-      time: '10:30 AM',
-      timingsDisplay: '10:30 AM onwards',
+      time: '10:00 AM',
+      timingsDisplay: '10:00 AM onwards',
       dressCode: 'Festive Yellow & Mustard Attire',
       venue: 'Chala Rohit street, vapi 396191',
       description: 'An auspicious morning filled with joy, turmeric blessings, traditional music, and colorful celebrations.',
@@ -116,8 +104,8 @@ export const initialWeddingData = {
       eventNumber: 'Event 3',
       name: 'Mandap Muhrat Ceremony',
       date: 'January 25, 2027',
-      time: '10:15 AM',
-      timingsDisplay: '10:15 AM onwards',
+      time: '09:00 AM',
+      timingsDisplay: '09:00 AM onwards',
       dressCode: 'Traditional Ethnic Attire',
       venue: 'Chala Rohit street, vapi 396191',
       description: 'A beautiful celebration of age-old traditions, as we prepare our mandap with prayers, love, and blessings for a lifetime of togetherness.',
@@ -128,8 +116,8 @@ export const initialWeddingData = {
       eventNumber: 'Event 4',
       name: 'Wedding Dinner',
       date: 'January 25, 2027',
-      time: '08:00 AM',
-      timingsDisplay: '08:00 AM onwards',
+      time: '08:30 AM',
+      timingsDisplay: '08:30 AM onwards',
       venue: 'Chala Rohit street, vapi 396191',
       description: 'An evening of delicious food, joyful moments, and beautiful memories as we celebrate love and togetherness with our loved ones.',
       mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
@@ -151,8 +139,8 @@ export const initialWeddingData = {
       eventNumber: 'Event 3', 
       name: 'Grahsantak Pooja', 
       date: 'January 26, 2027', 
-      time: '10:00 AM', 
-      timingsDisplay: '10:00 AM onwards', 
+      time: '11:00 AM', 
+      timingsDisplay: '11:00 AM onwards', 
       dressCode: 'Traditional Royal Indian Wear', 
       venue: 'Chala Rohit street, vapi 396191', 
       description: 'A sacred ceremony filled with traditional rituals and divine blessings, marking the beginning of a beautiful new chapter.', 
@@ -192,12 +180,12 @@ export const initialWeddingData = {
   },
 
   // Stay & Travel Logistics
-  // travel: {
-  //   eyebrow: 'Guest Information',
-  //   title: 'Stay & Travel',
-  //   cardTitle: 'Getting There',
-  //   details: 'Bus will depart from Umbergaon at 03:00 PM',
-  // },
+  travel: {
+    eyebrow: 'Guest Information',
+    title: 'Stay & Travel',
+    cardTitle: 'Getting There',
+    details: 'Bus will depart from Umbergaon at 03:00 PM',
+  },
 
   // Background Music
   music: {

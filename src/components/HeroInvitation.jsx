@@ -69,23 +69,7 @@ export default function HeroInvitation({ header, couple }) {
 
         {/* Couple Names & Parents Information */}
         <div className="space-y-3">
-
-          {/* Bride */}
-          <div>
-            <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl text-[#202D3C] font-light tracking-wide leading-tight">
-              {couple.bride.name}
-            </h1>
-            <p className="text-[11px] md:text-xs tracking-wider font-light text-[#6D829B] mt-1">
-              {couple.bride.parentage}
-            </p>
-          </div>
-
-          {/* Ampersand */}
-          <div className="py-1">
-            <span className="font-serif italic text-2xl md:text-3xl text-[#B08968] font-normal">&</span>
-          </div>
-
-          {/* Groom */}
+              {/* Groom */}
           <div>
             <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl text-[#202D3C] font-light tracking-wide leading-tight">
               {couple.groom.name}
@@ -94,6 +78,22 @@ export default function HeroInvitation({ header, couple }) {
               {couple.groom.parentage}
             </p>
           </div>
+          
+
+          {/* Ampersand */}
+          <div className="py-1">
+            <span className="font-serif italic text-2xl md:text-3xl text-[#B08968] font-normal">&</span>
+          </div>
+              {/* Bride */}
+          <div>
+            <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl text-[#202D3C] font-light tracking-wide leading-tight">
+              {couple.bride.name}
+            </h1>
+            <p className="text-[11px] md:text-xs tracking-wider font-light text-[#6D829B] mt-1">
+              {couple.bride.parentage}
+            </p>
+          </div>
+          
         </div>
 
         {/* Thin Gold Center Line */}

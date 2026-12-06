@@ -24,7 +24,7 @@ export default function FooterSection({ footer, couple }) {
       </p>
 
       <p className="font-serif text-base text-[#B08968] tracking-wider">
-        {couple.bride.name} & {couple.groom.name}
+        {couple.groom.name} & {couple.bride.name}
       </p>
 
       <div className="pt-4 flex items-center justify-center gap-1.5 text-[10px] tracking-[0.2em] uppercase text-[#6D829B]">
