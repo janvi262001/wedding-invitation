@@ -20,25 +20,25 @@ export default function ScratchReveal({ couple, onRevealed }) {
 
     // Draw luxury metallic foil overlay
     const gradient = ctx.createLinearGradient(0, 0, width, height);
-    gradient.addColorStop(0, '#D2E0EE');
-    gradient.addColorStop(0.25, '#F0F4F8');
-    gradient.addColorStop(0.5, '#B08968');
-    gradient.addColorStop(0.75, '#F0F4F8');
-    gradient.addColorStop(1, '#D2E0EE');
+    gradient.addColorStop(0, '#3D0B1A');
+    gradient.addColorStop(0.25, '#6E1128');
+    gradient.addColorStop(0.5, '#D9A760');
+    gradient.addColorStop(0.75, '#6E1128');
+    gradient.addColorStop(1, '#3D0B1A');
 
     ctx.fillStyle = gradient;
     ctx.fillRect(0, 0, width, height);
 
     // Decorative foil pattern / text
     ctx.font = '500 13px "Montserrat", sans-serif';
-    ctx.fillStyle = 'rgba(43, 30, 23, 0.45)';
+    ctx.fillStyle = 'rgba(253, 244, 236, 0.85)';
     ctx.textAlign = 'center';
     ctx.fillText('✦ SCRATCH HERE TO UNVEIL INVITATION ✦', width / 2, height / 2 - 10);
     ctx.font = '300 11px "Montserrat", sans-serif';
     ctx.fillText('Swipe or drag to reveal', width / 2, height / 2 + 15);
 
     // Add subtle ornamental border inside foil
-    ctx.strokeStyle = 'rgba(176, 137, 104, 0.6)';
+    ctx.strokeStyle = 'rgba(217, 167, 96, 0.65)';
     ctx.lineWidth = 1;
     ctx.strokeRect(12, 12, width - 24, height - 24);
   }, []);
@@ -53,7 +53,7 @@ export default function ScratchReveal({ couple, onRevealed }) {
         particleCount: 80,
         spread: 70,
         origin: { y: 0.6 },
-        colors: ['#B08968', '#D2E0EE', '#F0F4F8', '#FFD700', '#E5EFF8'],
+        colors: ['#D9A760', '#A31634', '#FDF4EC', '#FFD700', '#6E1128'],
       });
       setTimeout(() => {
         confetti({
@@ -61,14 +61,14 @@ export default function ScratchReveal({ couple, onRevealed }) {
           angle: 60,
           spread: 55,
           origin: { x: 0 },
-          colors: ['#B08968', '#D4AF37', '#FFFFFF']
+          colors: ['#D9A760', '#A31634', '#FDF4EC']
         });
         confetti({
           particleCount: 50,
           angle: 120,
           spread: 55,
           origin: { x: 1 },
-          colors: ['#B08968', '#D4AF37', '#FFFFFF']
+          colors: ['#D9A760', '#A31634', '#FDF4EC']
         });
       }, 250);
     } catch (e) {
@@ -145,33 +145,33 @@ export default function ScratchReveal({ couple, onRevealed }) {
   };
 
   return (
-    <div className={`fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#F0F4F8] transition-opacity duration-1000 p-4 ${isUnlocked ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}>
+    <div className={`fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#190409] transition-opacity duration-1000 p-4 ${isUnlocked ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}>
       {/* Top Banner Notice */}
-      <div className="absolute top-0 inset-x-0 bg-[#2B1E17]/90 text-[#FBF6EE] text-center py-2 px-4 shadow-md backdrop-blur-sm z-30">
-        <p className="text-[10px] tracking-[0.25em] uppercase font-semibold">Wedding Invitation Preview</p>
-        <p className="text-[10px] text-[#E6D5BF]/90">Scratch the card below to unlock</p>
+      <div className="absolute top-0 inset-x-0 bg-[#2A0712]/95 text-[#FDF4EC] border-b border-[#5C1628] text-center py-2 px-4 shadow-md backdrop-blur-sm z-30">
+        <p className="text-[10px] tracking-[0.25em] uppercase font-semibold text-[#D9A760]">Wedding Invitation Preview</p>
+        <p className="text-[10px] text-[#D8B2A6]">Scratch the card below to unlock</p>
       </div>
 
       {/* Center Interactive Scratch Card */}
-      <div className="relative w-full max-w-sm sm:max-w-md h-[460px] sm:h-[500px] rounded-3xl overflow-hidden shadow-2xl border border-[#D2E0EE] bg-white flex flex-col items-center justify-center text-center p-8 mt-6">
+      <div className="relative w-full max-w-sm sm:max-w-md h-[460px] sm:h-[500px] rounded-3xl overflow-hidden shadow-2xl border border-[#5C1628] bg-[#2A0712] flex flex-col items-center justify-center text-center p-8 mt-6">
         {/* Revealed Content Behind the Scratch Canvas */}
-        <div className="absolute inset-0 flex flex-col items-center justify-center p-8 bg-gradient-to-b from-[#F0F4F8] via-white to-[#F0F4F8] space-y-4">
-          <div className="w-16 h-16 rounded-full bg-[#E5EFF8] border border-[#B08968]/40 flex items-center justify-center text-[#B08968] animate-bounce">
-            <Heart className="w-8 h-8 fill-[#B08968]" />
+        <div className="absolute inset-0 flex flex-col items-center justify-center p-8 bg-gradient-to-b from-[#1F050C] via-[#2A0712] to-[#1F050C] space-y-4">
+          <div className="w-16 h-16 rounded-full bg-[#3D0B1A] border border-[#D9A760]/40 flex items-center justify-center text-[#D9A760] animate-bounce">
+            <Heart className="w-8 h-8 fill-[#A31634] text-[#D9A760]" />
           </div>
 
           <div className="space-y-1">
-            <p className="text-[10px] tracking-[0.3em] uppercase text-[#6D829B] font-semibold">
+            <p className="text-[10px] tracking-[0.3em] uppercase text-[#D8B2A6] font-semibold">
               You Are Cordially Invited
             </p>
-            <h2 className="font-serif text-3xl sm:text-4xl font-light text-[#202D3C] leading-snug">
+            <h2 className="font-serif text-3xl sm:text-4xl font-light text-[#FDF4EC] leading-snug">
               {couple.groom.name} <br />
-              <span className="italic font-serif text-[#B08968] text-2xl">&</span> <br />
+              <span className="italic font-serif text-[#D9A760] text-2xl">&</span> <br />
               {couple.bride.name}
             </h2>
           </div>
 
-          <p className="text-xs text-[#6D829B] tracking-wider uppercase font-medium">
+          <p className="text-xs text-[#D8B2A6] tracking-wider uppercase font-medium">
             ✨ Unlocked! Welcome to our celebration ✨
           </p>
         </div>
@@ -189,12 +189,12 @@ export default function ScratchReveal({ couple, onRevealed }) {
 
         {/* Scratched percentage indicator & quick unlock button */}
         <div className="absolute bottom-6 inset-x-0 z-20 flex flex-col items-center gap-2 pointer-events-auto">
-          <div className="text-[11px] font-medium tracking-widest px-4 py-1.5 rounded-full border border-[#D2E0EE] bg-[#F0F4F8]/90 text-[#6D829B] shadow-sm backdrop-blur-sm">
+          <div className="text-[11px] font-medium tracking-widest px-4 py-1.5 rounded-full border border-[#5C1628] bg-[#2A0712]/90 text-[#FDF4EC] shadow-sm backdrop-blur-sm">
             {percentRevealed}% REVEALED
           </div>
           <button
             onClick={triggerCelebration}
-            className="text-xs tracking-wider uppercase font-semibold text-[#B08968] hover:text-[#8B6F47] transition-colors py-1 px-3 underline underline-offset-4 decoration-[#B08968]/50"
+            className="text-xs tracking-wider uppercase font-semibold text-[#ECC485] hover:text-[#FDF4EC] transition-colors py-1 px-3 underline underline-offset-4 decoration-[#D9A760]/60"
           >
             Or tap here to open directly →
           </button>

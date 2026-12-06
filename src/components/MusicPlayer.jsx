@@ -32,11 +32,11 @@ export default function MusicPlayer({ music }) {
 
       <button
         onClick={toggleMusic}
-        className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-full bg-white/90 backdrop-blur-md border border-[#D2E0EE] shadow-lg hover:shadow-xl hover:border-[#B08968] text-[#202D3C] transition-all duration-300"
+        className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-full bg-[#2A0712]/90 backdrop-blur-md border border-[#5C1628] shadow-lg hover:shadow-xl hover:border-[#D9A760] text-[#FDF4EC] transition-all duration-300"
         title={isPlaying ? 'Pause Background Music' : 'Play Background Music'}
         aria-label="Toggle background music"
       >
-        <div className="w-7 h-7 rounded-full bg-[#E5EFF8] text-[#B08968] flex items-center justify-center">
+        <div className="w-7 h-7 rounded-full bg-[#3D0B1A] text-[#D9A760] flex items-center justify-center">
           {isPlaying ? (
             <Volume2 className="w-4 h-4 animate-pulse" />
           ) : (
@@ -45,10 +45,10 @@ export default function MusicPlayer({ music }) {
         </div>
 
         <div className="hidden sm:flex flex-col text-left pr-1">
-          <span className="text-[10px] tracking-wider uppercase font-semibold text-[#B08968]">
+          <span className="text-[10px] tracking-wider uppercase font-semibold text-[#D9A760]">
             {isPlaying ? 'Music Playing' : 'Play Music'}
           </span>
-          <span className="text-[9px] text-[#6D829B] max-w-[110px] truncate">
+          <span className="text-[9px] text-[#D8B2A6] max-w-[110px] truncate">
             {music.title || 'Wedding Melody'}
           </span>
         </div>
@@ -56,9 +56,9 @@ export default function MusicPlayer({ music }) {
         {/* Animated equalizer bars when playing */}
         {isPlaying && (
           <div className="flex items-end gap-0.5 h-3.5 px-1">
-            <span className="w-0.5 bg-[#B08968] h-full animate-[bounce_0.6s_ease-in-out_infinite]"></span>
-            <span className="w-0.5 bg-[#B08968] h-2/3 animate-[bounce_0.8s_ease-in-out_infinite_0.2s]"></span>
-            <span className="w-0.5 bg-[#B08968] h-4/5 animate-[bounce_0.7s_ease-in-out_infinite_0.4s]"></span>
+            <span className="w-0.5 bg-[#D9A760] h-full animate-[bounce_0.6s_ease-in-out_infinite]"></span>
+            <span className="w-0.5 bg-[#D9A760] h-2/3 animate-[bounce_0.8s_ease-in-out_infinite_0.2s]"></span>
+            <span className="w-0.5 bg-[#D9A760] h-4/5 animate-[bounce_0.7s_ease-in-out_infinite_0.4s]"></span>
           </div>
         )}
       </button>

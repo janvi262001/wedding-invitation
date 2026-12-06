@@ -16,7 +16,7 @@ export default function PetalsEffect({ enabled = true }) {
       duration: Math.random() * 8 + 7 + 's',
       delay: Math.random() * 5 + 's',
       opacity: Math.random() * 0.4 + 0.3,
-      color: i % 3 === 0 ? '#B08968' : i % 3 === 1 ? '#D2E0EE' : '#FFD79E',
+      color: i % 3 === 0 ? '#A31634' : i % 3 === 1 ? '#D9A760' : '#E899A8',
     }));
 
     setPetals(items);

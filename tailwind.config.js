@@ -7,13 +7,14 @@ export default {
   theme: {
     extend: {
       colors: {
-        themeBg: '#F0F4F8',
-        cardBg: '#FFFFFF',
-        textDark: '#202D3C',
-        textMuted: '#6D829B',
-        accentGold: '#B08968',
-        accentLight: '#E5EFF8',
-        borderSoft: '#D2E0EE',
+        themeBg: '#190409',
+        cardBg: '#2A0712',
+        textDark: '#FDF4EC',
+        textMuted: '#D8B2A6',
+        accentGold: '#D9A760',
+        accentLight: '#3D0B1A',
+        borderSoft: '#5C1628',
+        accentCherry: '#8B122C',
       },
       fontFamily: {
         serif: ['"Cormorant Garamond"', 'Playfair Display', 'Georgia', 'serif'],

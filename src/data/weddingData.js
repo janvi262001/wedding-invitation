@@ -17,13 +17,13 @@ export const asset = (path) => {
 export const initialWeddingData = {
   // Theme & Colors
   theme: {
-    primaryBg: '#F0F4F8',
-    cardBg: '#FFFFFF',
-    textDark: '#202D3C',
-    textMuted: '#6D829B',
-    accentGold: '#B08968',
-    accentLight: '#E5EFF8',
-    borderSoft: '#D2E0EE',
+    primaryBg: '#190409',
+    cardBg: '#2A0712',
+    textDark: '#FDF4EC',
+    textMuted: '#D8B2A6',
+    accentGold: '#D9A760',
+    accentLight: '#3D0B1A',
+    borderSoft: '#5C1628',
   },
 
   // Header & Sacred Invocation
@@ -83,9 +83,9 @@ export const initialWeddingData = {
       time: '08:30 AM',
       timingsDisplay: '08:30 AM onwards',
       dressCode: 'Festive Yellow & Mustard Attire',
-      venue: 'Chala Rohit street, vapi 396191',
+      venue: 'Rohit street umargam town, vapi 396170', 
       description: 'Inviting our beloved Bappa to grace the occasion and bless us with happiness, prosperity, and togetherness.',
-      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
+      mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
     {
       id: 'evt-haldi',
@@ -95,9 +95,9 @@ export const initialWeddingData = {
       time: '10:00 AM',
       timingsDisplay: '10:00 AM onwards',
       dressCode: 'Festive Yellow & Mustard Attire',
-      venue: 'Chala Rohit street, vapi 396191',
+      venue: 'Rohit street umargam town, vapi 396170', 
       description: 'An auspicious morning filled with joy, turmeric blessings, traditional music, and colorful celebrations.',
-      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
+      mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
     {
       id: 'evt-mandap',
@@ -107,9 +107,9 @@ export const initialWeddingData = {
       time: '09:00 AM',
       timingsDisplay: '09:00 AM onwards',
       dressCode: 'Traditional Ethnic Attire',
-      venue: 'Chala Rohit street, vapi 396191',
+      venue: 'Rohit street umargam town, vapi 396170', 
       description: 'A beautiful celebration of age-old traditions, as we prepare our mandap with prayers, love, and blessings for a lifetime of togetherness.',
-      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
+      mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
     {
       id: 'evt-dinner',
@@ -118,9 +118,9 @@ export const initialWeddingData = {
       date: 'January 25, 2027',
       time: '08:30 AM',
       timingsDisplay: '08:30 AM onwards',
-      venue: 'Chala Rohit street, vapi 396191',
+      venue: 'Rohit street umargam town, vapi 396170', 
       description: 'An evening of delicious food, joyful moments, and beautiful memories as we celebrate love and togetherness with our loved ones.',
-      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
+      mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
     {
       id: 'evt-sangeet',
@@ -130,9 +130,9 @@ export const initialWeddingData = {
       time: '09:00 PM',
       timingsDisplay: '09:00 PM onwards',
       dressCode: 'Indo-Western Glitz & Glamour',
-      venue: 'Chala Rohit street, vapi 396191',
+      venue: 'Rohit street umargam town, vapi 396170', 
       description: 'An evening filled with stellar dance performances, delicious cocktail toasts, and live musical rhythms that last until midnight.',
-      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
+      mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
     { 
       id: 'evt-grahsantak', 
@@ -142,9 +142,9 @@ export const initialWeddingData = {
       time: '11:00 AM', 
       timingsDisplay: '11:00 AM onwards', 
       dressCode: 'Traditional Royal Indian Wear', 
-      venue: 'Chala Rohit street, vapi 396191', 
+      venue: 'Rohit street umargam town, vapi 396170', 
       description: 'A sacred ceremony filled with traditional rituals and divine blessings, marking the beginning of a beautiful new chapter.', 
-      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7'
+      mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
     {
       id: 'evt-pheras',
@@ -156,7 +156,7 @@ export const initialWeddingData = {
       dressCode: 'Traditional Royal Indian Wear',
       venue: 'Chala Rohit street, vapi 396191',
       description: 'Join us under the stars as Jay and Janvi take their seven sacred vows around the holy fire to unite as one.',
-      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
+      mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
   ],
 
@@ -176,15 +176,15 @@ export const initialWeddingData = {
   venue: {
     title: 'Venue',
       venue: 'Chala Rohit street, vapi 396191',
-      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
+      mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA',
   },
 
   // Stay & Travel Logistics
   travel: {
-    eyebrow: 'Guest Information',
-    title: 'Stay & Travel',
+    eyebrow: 'Travel Information',
+    title: 'Travel',
     cardTitle: 'Getting There',
-    details: 'Bus will depart from Umbergaon at 03:00 PM',
+    details: 'Bus will depart from Umbergaon town at 03:00 PM',
   },
 
   // Background Music

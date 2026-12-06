@@ -9,8 +9,8 @@
   }
 
   body {
-    background-color: #F0F4F8;
-    color: #202D3C;
+    background-color: #190409;
+    color: #FDF4EC;
     margin: 0;
     padding: 0;
   }
@@ -18,13 +18,13 @@
 
 /* Custom gold gradient borders & text */
 .gold-gradient-text {
-  background: linear-gradient(135deg, #8B6F47 0%, #D4AF37 50%, #B08968 100%);
+  background: linear-gradient(135deg, #C69249 0%, #F3D9A4 50%, #D9A760 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .gold-gradient-border {
-  border-image: linear-gradient(to bottom right, #D2E0EE, #B08968, #D2E0EE) 1;
+  border-image: linear-gradient(to bottom right, #5C1628, #D9A760, #5C1628) 1;
 }
 
 /* Scratch canvas styling */
@@ -40,14 +40,14 @@
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #F0F4F8;
+  background: #190409;
 }
 ::-webkit-scrollbar-thumb {
-  background: #B08968;
+  background: #8B122C;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #8B6F47;
+  background: #D9A760;
 }
 
 /* Petals animation */

@@ -26,13 +26,13 @@ export default function Gallery({ gallery }) {
     <div className="space-y-10 pt-12 md:pt-20" id="gallery">
       {/* Section Header */}
       <div className="text-center space-y-2">
-        <p className="text-[10px] tracking-[0.3em] uppercase font-semibold text-[#B08968]">
+        <p className="text-[10px] tracking-[0.3em] uppercase font-semibold text-[#D9A760]">
           Memories
         </p>
-        <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-light tracking-wide text-[#202D3C]">
+        <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-light tracking-wide text-[#FDF4EC]">
           Our Gallery
         </h2>
-        <div className="w-12 h-px mx-auto mt-3 bg-[#B08968]"></div>
+        <div className="w-12 h-px mx-auto mt-3 bg-[#D9A760]"></div>
       </div>
 
       {/* Gallery Grid (2 Columns on mobile, 3 on tablet, 4 on desktop) */}
@@ -41,7 +41,7 @@ export default function Gallery({ gallery }) {
           <div
             key={item.id || index}
             onClick={() => openLightbox(index)}
-            className="group relative overflow-hidden rounded-xl border border-[#D2E0EE]/70 bg-white shadow-sm cursor-pointer aspect-[3/4] transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+            className="group relative overflow-hidden rounded-xl border border-[#5C1628] bg-[#2A0712] shadow-md cursor-pointer aspect-[3/4] transition-all duration-300 hover:shadow-xl hover:border-[#D9A760]/60 hover:-translate-y-1"
           >
             <img
               src={item.src}
@@ -50,11 +50,11 @@ export default function Gallery({ gallery }) {
               loading="lazy"
             />
             {/* Hover overlay with zoom icon */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#202D3C]/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-3">
-              <span className="text-white text-xs font-serif italic truncate">
+            <div className="absolute inset-0 bg-gradient-to-t from-[#120307]/90 via-[#2A0712]/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-3">
+              <span className="text-[#FDF4EC] text-xs font-serif italic truncate">
                 {item.caption || `Memory ${index + 1}`}
               </span>
-              <span className="text-[9px] uppercase tracking-wider text-[#D2E0EE] flex items-center gap-1 mt-0.5">
+              <span className="text-[9px] uppercase tracking-wider text-[#D8B2A6] flex items-center gap-1 mt-0.5">
                 <ZoomIn className="w-3 h-3" /> Click to enlarge
               </span>
             </div>
@@ -66,7 +66,7 @@ export default function Gallery({ gallery }) {
       {activeImageIndex !== null && (
         <div
           onClick={closeLightbox}
-          className="fixed inset-0 z-50 bg-[#202D3C]/95 backdrop-blur-md flex items-center justify-center p-4 transition-all duration-300"
+          className="fixed inset-0 z-50 bg-[#120307]/95 backdrop-blur-md flex items-center justify-center p-4 transition-all duration-300"
         >
           {/* Close button */}
           <button
@@ -94,13 +94,13 @@ export default function Gallery({ gallery }) {
             <img
               src={gallery[activeImageIndex].src}
               alt={gallery[activeImageIndex].caption}
-              className="max-h-[75vh] w-auto max-w-full object-contain rounded-lg shadow-2xl border border-white/20"
+              className="max-h-[75vh] w-auto max-w-full object-contain rounded-lg shadow-2xl border border-[#D9A760]/30"
             />
-            <div className="mt-3 text-center text-white space-y-1">
+            <div className="mt-3 text-center text-[#FDF4EC] space-y-1">
               <p className="font-serif italic text-lg">
                 {gallery[activeImageIndex].caption}
               </p>
-              <p className="text-xs uppercase tracking-widest text-[#B08968]">
+              <p className="text-xs uppercase tracking-widest text-[#D9A760]">
                 {activeImageIndex + 1} of {gallery.length}
               </p>
             </div>

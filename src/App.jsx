@@ -47,7 +47,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F0F4F8] text-[#202D3C] flex flex-col items-center selection:bg-amber-200 selection:text-amber-900 relative">
+    <div className="min-h-screen bg-[#190409] text-[#FDF4EC] flex flex-col items-center selection:bg-[#8B122C] selection:text-[#FDF4EC] relative">
       {/* Falling Flower Petals / Sparkles Effect */}
       <PetalsEffect enabled={petalsEnabled} />
 
@@ -79,7 +79,7 @@ export default function App() {
 
         {/* Scroll Nudge Hint */}
         <div className="text-center">
-          <p className="text-[10px] tracking-[0.2em] uppercase text-[#6D829B] animate-bounce font-medium">
+          <p className="text-[10px] tracking-[0.2em] uppercase text-[#D8B2A6] animate-bounce font-medium">
             Scroll to Explore ↓
           </p>
         </div>

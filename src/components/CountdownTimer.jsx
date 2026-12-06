@@ -40,19 +40,19 @@ export default function CountdownTimer({ targetDate }) {
 
   return (
     <div className="text-center space-y-4 py-8">
-      <p className="text-[10px] sm:text-[11px] tracking-[0.3em] uppercase font-semibold text-[#B08968]">
+      <p className="text-[10px] sm:text-[11px] tracking-[0.3em] uppercase font-semibold text-[#D9A760]">
         Counting Down To Forever
       </p>
 
       <div className="flex flex-nowrap justify-center gap-2 sm:gap-4 md:gap-6">
         {timeBlocks.map((block, idx) => (
           <div key={idx} className="text-center w-[68px] sm:w-[80px] shrink-0 flex flex-col items-center">
-            <div className="w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 flex items-center justify-center rounded-full shrink-0 border-[1.5px] border-[#B08968] bg-[#E5EFF8] shadow-sm">
-              <span className="font-serif text-xl sm:text-2xl md:text-3xl font-light text-[#202D3C]">
+            <div className="w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 flex items-center justify-center rounded-full shrink-0 border-[1.5px] border-[#D9A760] bg-[#2A0712] shadow-md">
+              <span className="font-serif text-xl sm:text-2xl md:text-3xl font-light text-[#FDF4EC]">
                 {block.value}
               </span>
             </div>
-            <p className="text-[9px] sm:text-[10px] tracking-[0.15em] uppercase mt-2 font-semibold text-[#6D829B]">
+            <p className="text-[9px] sm:text-[10px] tracking-[0.15em] uppercase mt-2 font-semibold text-[#D8B2A6]">
               {block.label}
             </p>
           </div>
