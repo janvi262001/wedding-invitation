@@ -132,7 +132,7 @@ export default function App() {
       </main>
 
       {/* Floating Background Music Player */}
-      <MusicPlayer music={weddingData.music} />
+      {/* <MusicPlayer music={weddingData.music} /> */}
 
       {/* Visual Content Customization Modal Drawer */}
       <EditContentModal

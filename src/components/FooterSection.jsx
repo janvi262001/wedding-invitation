@@ -3,7 +3,7 @@ import { Heart } from 'lucide-react';
 
 export default function FooterSection({ footer, couple }) {
   return (
-    <div className="text-center pt-16 pb-12 space-y-4">
+    <div className="text-center pt-4 pb-12 space-y-4">
       {/* Wave Flourish */}
       <div className="flex justify-center py-2 opacity-70">
         <svg width="120" height="24" viewBox="0 0 120 24" fill="none">
@@ -24,7 +24,7 @@ export default function FooterSection({ footer, couple }) {
       </p>
 
       <p className="font-serif text-base text-[#B08968] tracking-wider">
-        {couple.groom.name} & {couple.bride.name}
+        {couple.bride.name} & {couple.groom.name}
       </p>
 
       <div className="pt-4 flex items-center justify-center gap-1.5 text-[10px] tracking-[0.2em] uppercase text-[#6D829B]">

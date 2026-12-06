@@ -29,7 +29,7 @@ export default function VenueTravel({ venue, travel }) {
       </div>
 
       {/* Guest Information: Stay & Travel */}
-      <div className="space-y-6 pt-6">
+      {/* <div className="space-y-6 pt-6">
         <div className="text-center space-y-2">
           <p className="text-[10px] tracking-[0.3em] uppercase font-semibold text-[#B08968]">
             {travel.eyebrow}
@@ -53,7 +53,7 @@ export default function VenueTravel({ venue, travel }) {
             {travel.details}
           </p>
         </div>
-      </div>
+      </div> */}
     </div>
   );
 }

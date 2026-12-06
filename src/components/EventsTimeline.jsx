@@ -70,7 +70,7 @@ export default function EventsTimeline({ events }) {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3">
+                {event.dressCode && <div className="flex items-start gap-3">
                   <Shirt className="w-4 h-4 mt-0.5 text-[#B08968] shrink-0" />
                   <div>
                     <p className="font-semibold text-[10px] tracking-[0.12em] uppercase text-[#202D3C]">
@@ -80,7 +80,7 @@ export default function EventsTimeline({ events }) {
                       {event.dressCode}
                     </p>
                   </div>
-                </div>
+                </div>}
               </div>
 
               {/* Venue Row */}

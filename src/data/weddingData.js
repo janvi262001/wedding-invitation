@@ -6,6 +6,14 @@
  * All changes will automatically reflect across the entire application.
  */
 
+const base = import.meta.env.BASE_URL || '/';
+export const asset = (path) => {
+  if (!path || path.startsWith('http://') || path.startsWith('https://') || path.startsWith('data:')) {
+    return path;
+  }
+  return `${base}${path.replace(/^\//, '')}`;
+};
+
 export const initialWeddingData = {
   // Theme & Colors
   theme: {
@@ -20,7 +28,7 @@ export const initialWeddingData = {
 
   // Header & Sacred Invocation
   header: {
-    symbolIcon: '/images/ganesha.svg',
+    symbolIcon: asset('/images/ganesha.svg'),
     invocationText: '|| Shree Ganeshaya Namah ||',
     familiesText: 'Together With Their Families',
     invitationNote: 'Request the honour of your presence',
@@ -28,27 +36,27 @@ export const initialWeddingData = {
 
   // Couple Information
   couple: {
+     bride: {
+      name: 'Janvi Rohit',
+      role: 'The Bride',
+      parentage: 'D/o Mr. Mahesh & Mrs. Aruna Rohit',
+      image: asset('/images/bride.JPG'),
+      alt: 'Janvi Rohit',
+    },
     groom: {
       name: 'Jay Surve',
       role: 'The Groom',
       parentage: 'S/o Late Mr. Dinesh & Mrs. Varsha Surve',
-      image: '/images/groom.jpg',
+      image: asset('/images/groom.JPG'),
       alt: 'Jay Surve',
-    },
-    bride: {
-      name: 'Janvi Rohit',
-      role: 'The Bride',
-      parentage: 'D/o Mr. Mahesh & Mrs. Aruna Rohit',
-      image: '/images/bride.jpg',
-      alt: 'Janvi Rohit',
-    },
+    }
   },
 
   // Save the Date & Countdown Target (ISO Format)
   saveTheDate: {
     title: 'Save The Date',
     displayDate: 'January 26, 2027',
-    targetDateTime: '2027-01-26T17:00:00+05:30', // Used for live countdown calculation
+    targetDateTime: '2027-01-26T20:00:00+05:30', // Used for live countdown calculation
     calendarEvent: {
       title: 'Jay & Janvi Wedding Celebration',
       description: 'Join us to celebrate the wedding of Jay Surve & Janvi Rohit!',
@@ -61,81 +69,140 @@ export const initialWeddingData = {
   // Our Love Story
   story: {
     eyebrow: 'Our Story',
-    quote: '“Met on Instagram profile slowly knowing each other and shared conversations, and eventually realized that their paths were meant to run side-by-side forever.”',
+    quote: '“What began with a simple connection turned into a beautiful journey of love. With every conversation, our hearts grew closer, and we found in each other a forever worth celebrating.”',
     tagline: '— A celebration of love, culture, and the beginning of forever.',
   },
 
   // Celebrations & Events Timeline
   events: [
+     {
+      id: 'evt-mehendi',
+      eventNumber: 'Event 1',
+      name: 'Mehendi Ceremony',
+      date: 'January 23, 2027',
+      time: '10:00 AM',
+      timingsDisplay: '10:00 AM onwards',
+      dressCode: 'Shades of Green & Floral Ethnic Attire',
+      venue: 'Chala Rohit street, vapi 396191',
+      description: 'A joyful celebration filled with music, laughter, colourful traditions, and beautiful mehendi designs, creating memories to cherish forever.',
+      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
+    },
+    {
+      id: 'evt-ganesh-pooja',
+      eventNumber: 'Event 1',
+      name: 'Ganesh Pooja',
+      date: 'January 24, 2027',
+      time: '08:45 AM',
+      timingsDisplay: '08:45 AM onwards',
+      dressCode: 'Festive Yellow & Mustard Attire',
+      venue: 'Chala Rohit street, vapi 396191',
+      description: 'Inviting our beloved Bappa to grace the occasion and bless us with happiness, prosperity, and togetherness.',
+      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
+    },
     {
       id: 'evt-haldi',
-      eventNumber: 'Event 1',
+      eventNumber: 'Event 2',
       name: 'Haldi Ceremony',
       date: 'January 24, 2027',
-      time: '11:00 AM',
-      timingsDisplay: '11:00 AM onwards',
+      time: '10:30 AM',
+      timingsDisplay: '10:30 AM onwards',
       dressCode: 'Festive Yellow & Mustard Attire',
-      venue: 'Rohitvas, Umbergaon Town 396170',
+      venue: 'Chala Rohit street, vapi 396191',
       description: 'An auspicious morning filled with joy, turmeric blessings, traditional music, and colorful celebrations.',
-      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Rohitvas%2C+Umbergaon+Town+396170',
+      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
+    },
+    {
+      id: 'evt-mandap',
+      eventNumber: 'Event 3',
+      name: 'Mandap Muhrat Ceremony',
+      date: 'January 25, 2027',
+      time: '10:15 AM',
+      timingsDisplay: '10:15 AM onwards',
+      dressCode: 'Traditional Ethnic Attire',
+      venue: 'Chala Rohit street, vapi 396191',
+      description: 'A beautiful celebration of age-old traditions, as we prepare our mandap with prayers, love, and blessings for a lifetime of togetherness.',
+      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
+    },
+    {
+      id: 'evt-dinner',
+      eventNumber: 'Event 4',
+      name: 'Wedding Dinner',
+      date: 'January 25, 2027',
+      time: '08:00 AM',
+      timingsDisplay: '08:00 AM onwards',
+      venue: 'Chala Rohit street, vapi 396191',
+      description: 'An evening of delicious food, joyful moments, and beautiful memories as we celebrate love and togetherness with our loved ones.',
+      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
     },
     {
       id: 'evt-sangeet',
-      eventNumber: 'Event 2',
+      eventNumber: 'Event 5',
       name: 'Sangeet Night',
       date: 'January 25, 2027',
-      time: '07:30 PM',
-      timingsDisplay: '07:30 PM onwards',
+      time: '09:00 PM',
+      timingsDisplay: '09:00 PM onwards',
       dressCode: 'Indo-Western Glitz & Glamour',
-      venue: 'Rohitvas, Umbergaon Town 396170',
+      venue: 'Chala Rohit street, vapi 396191',
       description: 'An evening filled with stellar dance performances, delicious cocktail toasts, and live musical rhythms that last until midnight.',
-      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Rohitvas%2C+Umbergaon+Town+396170',
+      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
+    },
+    { 
+      id: 'evt-grahsantak', 
+      eventNumber: 'Event 3', 
+      name: 'Grahsantak Pooja', 
+      date: 'January 26, 2027', 
+      time: '10:00 AM', 
+      timingsDisplay: '10:00 AM onwards', 
+      dressCode: 'Traditional Royal Indian Wear', 
+      venue: 'Chala Rohit street, vapi 396191', 
+      description: 'A sacred ceremony filled with traditional rituals and divine blessings, marking the beginning of a beautiful new chapter.', 
+      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7'
     },
     {
       id: 'evt-pheras',
       eventNumber: 'Event 3',
       name: 'Main Pheras (The Wedding)',
       date: 'January 26, 2027',
-      time: '05:00 PM',
-      timingsDisplay: '05:00 PM onwards',
+      time: '08:05 PM',
+      timingsDisplay: '08:05 PM onwards',
       dressCode: 'Traditional Royal Indian Wear',
-      venue: 'Rohitvas, Near Dabhel check post, Chala, Vapi',
+      venue: 'Chala Rohit street, vapi 396191',
       description: 'Join us under the stars as Jay and Janvi take their seven sacred vows around the holy fire to unite as one.',
-      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Rohitvas%2C+Near+Dabhel+check+post%2C+Chala%2C+Vapi',
+      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
     },
   ],
 
   // Photo Memories Gallery
   gallery: [
-    { id: 1, src: '/images/gallery-1.jpg', caption: 'Sweet Memories' },
-    { id: 2, src: '/images/gallery-2.jpg', caption: 'Cherished Moments' },
-    { id: 3, src: '/images/gallery-3.jpg', caption: 'Together Forever' },
-    { id: 4, src: '/images/gallery-4.jpg', caption: 'Laughter & Love' },
-    { id: 5, src: '/images/gallery-5.jpg', caption: 'Joyful Times' },
-    { id: 6, src: '/images/gallery-6.jpg', caption: 'Unforgettable Days' },
-    { id: 7, src: '/images/gallery-7.jpg', caption: 'Two Hearts As One' },
-    { id: 8, src: '/images/gallery-8.jpg', caption: 'Beginning of Forever' },
+    { id: 1, src: asset('/images/gallery-1.jpeg'), caption: 'Sweet Memories' },
+    { id: 2, src: asset('/images/gallery-2.jpg'), caption: 'Cherished Moments' },
+    { id: 3, src: asset('/images/gallery-3.jpg'), caption: 'Together Forever' },
+    { id: 4, src: asset('/images/gallery-4.jpeg'), caption: 'Laughter & Love' },
+    { id: 5, src: asset('/images/gallery-5.JPG'), caption: 'Joyful Times' },
+    { id: 6, src: asset('/images/gallery-6.jpg'), caption: 'Unforgettable Days' },
+    { id: 7, src: asset('/images/gallery-7.jpeg'), caption: 'Two Hearts As One' },
+    { id: 8, src: asset('/images/gallery-8.JPG'), caption: 'Beginning of Forever' },
   ],
 
   // Main Venue Details
   venue: {
     title: 'Venue',
-    address: 'Rohitvas, Near Dabhel check post, Chala, Vapi',
-    mapUrl: 'https://www.google.com/maps/search/?api=1&query=Rohitvas%20%2C%20Near%20Dabhel%20check%20post%20%2C%20Chala%20%2C%20Vapi%20',
+      venue: 'Chala Rohit street, vapi 396191',
+      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7',
   },
 
   // Stay & Travel Logistics
-  travel: {
-    eyebrow: 'Guest Information',
-    title: 'Stay & Travel',
-    cardTitle: 'Getting There',
-    details: 'Bus will depart from Umbergaon at 03:00 PM',
-  },
+  // travel: {
+  //   eyebrow: 'Guest Information',
+  //   title: 'Stay & Travel',
+  //   cardTitle: 'Getting There',
+  //   details: 'Bus will depart from Umbergaon at 03:00 PM',
+  // },
 
   // Background Music
   music: {
     enabled: true,
-    audioUrl: '/audio/wedding-music.mp3',
+    audioUrl: asset('/audio/wedding-music.mp3'),
     fallbackAudioUrl: 'https://actions.google.com/sounds/v1/water/rain_heavy.ogg', // or royal chime
     title: 'Royal Indian Sitar & Shehnai',
   },

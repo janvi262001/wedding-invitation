@@ -242,72 +242,6 @@ export default function EditContentModal({ isOpen, onClose, data, onSave, onRese
                   </div>
                 </div>
               </div>
-
-              {/* Groom Details */}
-              <div className="p-4 rounded-xl border border-[#D2E0EE] space-y-4">
-                <div className="flex items-center gap-2 text-[#B08968] font-serif text-lg">
-                  <Heart className="w-4 h-4 fill-[#B08968]" />
-                  <span>The Groom</span>
-                </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  <div>
-                    <label className="block text-[11px] font-medium text-[#202D3C] mb-1">
-                      Groom Name
-                    </label>
-                    <input
-                      type="text"
-                      value={formData.couple.groom.name}
-                      onChange={(e) => handleCoupleChange('groom', 'name', e.target.value)}
-                      className="w-full text-xs p-2 rounded border border-[#D2E0EE] bg-white"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-[11px] font-medium text-[#202D3C] mb-1">
-                      Role Title
-                    </label>
-                    <input
-                      type="text"
-                      value={formData.couple.groom.role}
-                      onChange={(e) => handleCoupleChange('groom', 'role', e.target.value)}
-                      className="w-full text-xs p-2 rounded border border-[#D2E0EE] bg-white"
-                    />
-                  </div>
-                  <div className="sm:col-span-2">
-                    <label className="block text-[11px] font-medium text-[#202D3C] mb-1">
-                      Groom Parents / Lineage
-                    </label>
-                    <input
-                      type="text"
-                      value={formData.couple.groom.parentage}
-                      onChange={(e) => handleCoupleChange('groom', 'parentage', e.target.value)}
-                      className="w-full text-xs p-2 rounded border border-[#D2E0EE] bg-white"
-                    />
-                  </div>
-                  <div className="sm:col-span-2">
-                    <label className="block text-[11px] font-medium text-[#202D3C] mb-1">
-                      Groom Photo (URL or Upload)
-                    </label>
-                    <div className="flex gap-2">
-                      <input
-                        type="text"
-                        value={formData.couple.groom.image}
-                        onChange={(e) => handleCoupleChange('groom', 'image', e.target.value)}
-                        className="flex-1 text-xs p-2 rounded border border-[#D2E0EE] bg-white"
-                      />
-                      <label className="px-3 py-2 bg-[#E5EFF8] text-[#B08968] text-xs rounded border border-[#B08968]/30 cursor-pointer hover:bg-[#B08968] hover:text-white transition-colors">
-                        Upload
-                        <input
-                          type="file"
-                          accept="image/*"
-                          className="hidden"
-                          onChange={(e) => handleImageFileUpload(e, (dataUri) => handleCoupleChange('groom', 'image', dataUri))}
-                        />
-                      </label>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
               {/* Bride Details */}
               <div className="p-4 rounded-xl border border-[#D2E0EE] space-y-4">
                 <div className="flex items-center gap-2 text-[#B08968] font-serif text-lg">
@@ -366,6 +300,70 @@ export default function EditContentModal({ isOpen, onClose, data, onSave, onRese
                           accept="image/*"
                           className="hidden"
                           onChange={(e) => handleImageFileUpload(e, (dataUri) => handleCoupleChange('bride', 'image', dataUri))}
+                        />
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              {/* Groom Details */}
+              <div className="p-4 rounded-xl border border-[#D2E0EE] space-y-4">
+                <div className="flex items-center gap-2 text-[#B08968] font-serif text-lg">
+                  <Heart className="w-4 h-4 fill-[#B08968]" />
+                  <span>The Groom</span>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label className="block text-[11px] font-medium text-[#202D3C] mb-1">
+                      Groom Name
+                    </label>
+                    <input
+                      type="text"
+                      value={formData.couple.groom.name}
+                      onChange={(e) => handleCoupleChange('groom', 'name', e.target.value)}
+                      className="w-full text-xs p-2 rounded border border-[#D2E0EE] bg-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-[11px] font-medium text-[#202D3C] mb-1">
+                      Role Title
+                    </label>
+                    <input
+                      type="text"
+                      value={formData.couple.groom.role}
+                      onChange={(e) => handleCoupleChange('groom', 'role', e.target.value)}
+                      className="w-full text-xs p-2 rounded border border-[#D2E0EE] bg-white"
+                    />
+                  </div>
+                  <div className="sm:col-span-2">
+                    <label className="block text-[11px] font-medium text-[#202D3C] mb-1">
+                      Groom Parents / Lineage
+                    </label>
+                    <input
+                      type="text"
+                      value={formData.couple.groom.parentage}
+                      onChange={(e) => handleCoupleChange('groom', 'parentage', e.target.value)}
+                      className="w-full text-xs p-2 rounded border border-[#D2E0EE] bg-white"
+                    />
+                  </div>
+                  <div className="sm:col-span-2">
+                    <label className="block text-[11px] font-medium text-[#202D3C] mb-1">
+                      Groom Photo (URL or Upload)
+                    </label>
+                    <div className="flex gap-2">
+                      <input
+                        type="text"
+                        value={formData.couple.groom.image}
+                        onChange={(e) => handleCoupleChange('groom', 'image', e.target.value)}
+                        className="flex-1 text-xs p-2 rounded border border-[#D2E0EE] bg-white"
+                      />
+                      <label className="px-3 py-2 bg-[#E5EFF8] text-[#B08968] text-xs rounded border border-[#B08968]/30 cursor-pointer hover:bg-[#B08968] hover:text-white transition-colors">
+                        Upload
+                        <input
+                          type="file"
+                          accept="image/*"
+                          className="hidden"
+                          onChange={(e) => handleImageFileUpload(e, (dataUri) => handleCoupleChange('groom', 'image', dataUri))}
                         />
                       </label>
                     </div>
@@ -440,7 +438,8 @@ export default function EditContentModal({ isOpen, onClose, data, onSave, onRese
                         className="w-full text-xs p-2 rounded border border-[#D2E0EE]"
                       />
                     </div>
-                    <div>
+                    {
+                    event.dressCode &&<div>
                       <label className="block text-[11px] font-medium text-[#202D3C] mb-1">
                         Dress Code
                       </label>
@@ -451,6 +450,7 @@ export default function EditContentModal({ isOpen, onClose, data, onSave, onRese
                         className="w-full text-xs p-2 rounded border border-[#D2E0EE]"
                       />
                     </div>
+                    }
                     <div className="sm:col-span-2">
                       <label className="block text-[11px] font-medium text-[#202D3C] mb-1">
                         Venue

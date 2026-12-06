@@ -80,14 +80,14 @@ export default function Navbar({ couple, onOpenEditor, petalsEnabled, onTogglePe
           </button>
 
           {/* Visual Customizer / Edit Content Button */}
-          <button
+          {/* <button
             onClick={onOpenEditor}
             className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#B08968] hover:bg-[#8B6F47] text-white text-xs font-medium shadow-sm transition-all duration-200"
             title="Edit Content & Photos"
           >
             <Edit3 className="w-3.5 h-3.5" />
             <span className="text-[10px] uppercase tracking-wider font-semibold">Edit Content</span>
-          </button>
+          </button> */}
         </div>
       </div>
     </nav>
