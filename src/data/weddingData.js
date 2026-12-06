@@ -175,7 +175,7 @@ export const initialWeddingData = {
   // Main Venue Details
   venue: {
     title: 'Venue',
-      venue: 'Chala Rohit street, vapi 396191',
+      address: 'Rohit street umargam town, vapi 396170',
       mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA',
   },
 
@@ -184,7 +184,7 @@ export const initialWeddingData = {
     eyebrow: 'Travel Information',
     title: 'Travel',
     cardTitle: 'Getting There',
-    details: 'Bus will depart from Umbergaon town at 03:00 PM',
+    details: 'Buses will depart from Umbergaon town at 03:00 PM',
   },
 
   // Background Music
