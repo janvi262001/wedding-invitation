@@ -156,7 +156,7 @@ export const initialWeddingData = {
       dressCode: 'Traditional Royal Indian Wear',
       venue: 'Chala Rohit street, vapi 396191',
       description: 'Join us under the stars as Jay and Janvi take their seven sacred vows around the holy fire to unite as one.',
-      mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
+      mapUrl: 'https://maps.app.goo.gl/awuXSbDxqhnWdsTq7'
     },
   ],
 
@@ -175,7 +175,7 @@ export const initialWeddingData = {
   // Main Venue Details
   venue: {
     title: 'Venue',
-      address: 'Rohit street umargam town, vapi 396170',
+      address: 'Rohit street Umargam town, 396170',
       mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA',
   },
 
