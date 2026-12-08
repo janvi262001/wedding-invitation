@@ -83,7 +83,7 @@ export const initialWeddingData = {
       time: '08:30 AM',
       timingsDisplay: '08:30 AM onwards',
       dressCode: 'Festive Yellow & Mustard Attire',
-      venue: 'Rohit street umargam town, vapi 396170', 
+      venue: 'Rohit street umargam town, 396170', 
       description: 'Inviting our beloved Bappa to grace the occasion and bless us with happiness, prosperity, and togetherness.',
       mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
@@ -95,7 +95,7 @@ export const initialWeddingData = {
       time: '10:00 AM',
       timingsDisplay: '10:00 AM onwards',
       dressCode: 'Festive Yellow & Mustard Attire',
-      venue: 'Rohit street umargam town, vapi 396170', 
+      venue: 'Rohit street umargam town, 396170', 
       description: 'An auspicious morning filled with joy, turmeric blessings, traditional music, and colorful celebrations.',
       mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
@@ -107,7 +107,7 @@ export const initialWeddingData = {
       time: '09:00 AM',
       timingsDisplay: '09:00 AM onwards',
       dressCode: 'Traditional Ethnic Attire',
-      venue: 'Rohit street umargam town, vapi 396170', 
+      venue: 'Rohit street umargam town, 396170', 
       description: 'A beautiful celebration of age-old traditions, as we prepare our mandap with prayers, love, and blessings for a lifetime of togetherness.',
       mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
@@ -116,9 +116,9 @@ export const initialWeddingData = {
       eventNumber: 'Event 4',
       name: 'Wedding Dinner',
       date: 'January 25, 2027',
-      time: '08:30 AM',
-      timingsDisplay: '08:30 AM onwards',
-      venue: 'Rohit street umargam town, vapi 396170', 
+      time: '08:30 PM',
+      timingsDisplay: '08:30 PM onwards',
+      venue: 'Rohit street umargam town, 396170', 
       description: 'An evening of delicious food, joyful moments, and beautiful memories as we celebrate love and togetherness with our loved ones.',
       mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
@@ -130,7 +130,7 @@ export const initialWeddingData = {
       time: '09:00 PM',
       timingsDisplay: '09:00 PM onwards',
       dressCode: 'Indo-Western Glitz & Glamour',
-      venue: 'Rohit street umargam town, vapi 396170', 
+      venue: 'Rohit street umargam town, 396170', 
       description: 'An evening filled with stellar dance performances, delicious cocktail toasts, and live musical rhythms that last until midnight.',
       mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
@@ -142,7 +142,7 @@ export const initialWeddingData = {
       time: '11:00 AM', 
       timingsDisplay: '11:00 AM onwards', 
       dressCode: 'Traditional Royal Indian Wear', 
-      venue: 'Rohit street umargam town, vapi 396170', 
+      venue: 'Rohit street umargam town, 396170', 
       description: 'A sacred ceremony filled with traditional rituals and divine blessings, marking the beginning of a beautiful new chapter.', 
       mapUrl: 'https://maps.app.goo.gl/szb91yV7kGLGFTjCA'
     },
